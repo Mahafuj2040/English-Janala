@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>English Janala | Best Platform for learning English</title>
+    <!-- Favicon -->
+    <link rel="shortcut icon" href="assets/favicon.png" type="image/x-icon" />
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles/style.css" />
+    <!-- Tailwind and DaisyUi -->
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- font awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- google font -->
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div class="navbar bg-blue-50 shadow-sm">
+                <div class="navbar-start">
+                    <div class="dropdown">
+                        <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24"
+                                stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M4 6h16M4 12h8m-8 6h16" />
+                            </svg>
+                        </div>
+                        <ul tabindex="0"
+                            class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
+                            <li>
+                                <a href="">
+                                    <i class="fa-solid fa-circle-question"></i>
+                                    FAQ
+                                </a>
+
+                            </li>
+                            <li>
+                                <a href="">
+                                    <i class="fa-solid fa-book-open"></i>
+                                    Learn
+                                </a>
+                            </li>
+                            <li>
+                                <a href="">
+                                    <i class="fa-solid fa-arrow-right-from-bracket"></i>
+                                    LogOut
+                                </a>
+
+                            </li>
+                        </ul>
+                    </div>
+                    <a class="btn btn-ghost text-xl flex items-center"><span
+                            class="font-bold text-blue-500">English</span><span
+                            class="hind-siliguri font-semibold">জানালা</span></a>
+                </div>
+                <div class="navbar-end hidden lg:flex">
+                    <ul class="menu menu-horizontal px-1 space-x-4">
+                        <li>
+                            <a href="#faq" class="btn btn-outline btn-primary flex items-center gap-2">
+                                <i class="fa-solid fa-circle-question"></i>
+                                FAQ
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#learn" class="btn btn-outline btn-primary flex items-center gap-2">
+                                <i class="fa-solid fa-book-open"></i>
+                                Learn
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#logout" class="btn btn-outline btn-primary flex items-center gap-2">
+                                <i class="fa-solid fa-arrow-right-from-bracket"></i>
+                                LogOut
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+        </nav>
+        <section
+            class="banner flex flex-col-reverse md:flex-row text-center md:text-left justify-center items-center w-11/12 mx-auto gap-10 mt-5 md:px-0">
+            <div class="banner-content md:max-w-[45%]">
+                <h2 class="font-bold text-3xl md:text-5xl"><span class="text-blue-400">English</span> is easy!!</h2>
+                <p class="hind-siliguri mt-5 text-gray-500">আজ থেকেই আপনার ভাষা শেখার যাত্রা শুরু করুন। আপনি যদি নতুন হন
+                    অথবা আপনার দক্ষতা বাড়াতে চান, আমাদের Interactive Lessons আপনাকে নিয়ে যাবে অন্য একটি Level এ</p>
+            </div>
+            <div class="banner-img max-w-[45%]">
+                <img class="md:w-[80%]" src="assets/hero-student.png" alt="">
+            </div>
+        </section>
+    </header>
+    <main>
+        <section class="learn-section mt-20 mb-10">
+            <h2 class="font-bold text-3xl md:text-4xl mb-10 text-center"><span class="text-blue-400">Let's </span>Learn
+                Vocabularies</h2>
+            <div id="lessons-container" class="flex flex-wrap justify-center items-center gap-5"></div>
+        </section>
+
+
+
+        <section id="lesson-section" class=" p-3 md:p-10 bg-gray-100 mb-10 w-11/12 mx-auto rounded-lg ">
+
+            <div id="spinner-section" class="flex justify-center items-center hidden">
+                <span class="loading loading-spinner w-20 h-20  text-primary"></span>
+                <!-- <span class="loading loading-dots loading-primary"></span> -->
+            </div>
+
+            <div id="lesson-cards" class="lesson-cards grid md:grid-cols-3 md:gap-5 justify-center items-center">
+                <div id="lesson-fault-msg" class="text-center space-y-7 hind-siliguri py-5 col-span-full">
+                    <p class="text-[16px] text-gray-400">আপনি এখনো কোন Lesson Select করেননি</p>
+                    <h2 class="text-4xl font-bold">একটি Lesson Select করুন।</h2>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer></footer>
+
+    <!-- Open the modal using ID.showModal() method -->
+    <dialog id="word_modal" class="modal modal-bottom sm:modal-middle">
+        <div class="modal-box">
+
+            <div id="modal-container" class="modal-card space-y-5 border-1 border-blue-100 p-10 rounded">
+                <div>
+                    <h2 class="hind-siliguri font-bold text-2xl">Eager (<i class="fa-solid fa-microphone-lines"></i>
+                        :ইগার)</h2>
+                </div>
+                <div>
+                    <h3 class="font-semibold text-xl">Meaning</h3>
+                    <p class="hind-siliguri">আগ্রহী</p>
+                </div>
+                <div>
+                    <h3 class="font-semibold text-xl">Example</h3>
+                    <p class="">The kids were eager to open their gifts.</p>
+                </div>
+                <div>
+                    <h3 class="hind-siliguri font-semibold text-xl">সমার্থক শব্দ গুলো</h3>
+                    <div class="flex gap-3 mt-2">
+                        <p class="border-1 border-gray-300 bg-blue-100 px-2 py-1 rounded-sm">Enthusiastic</p>
+                        <p class="border-1 border-gray-300 bg-blue-100 px-2 py-1 rounded-sm">excited</p>
+                        <p class="border-1 border-gray-300 bg-blue-100 px-2 py-1 rounded-sm">keen</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="modal-action flex justify-start items-start">
+                <form method="dialog" class="">
+                    <!-- if there is a button in form, it will close the modal -->
+                    <button class="btn bg-[#422AD5] text-white">Complete Learning</button>
+                </form>
+            </div>
+        </div>
+    </dialog>
+
+    <script src="scripts/app.js"></script>
+</body>
+
+</html>
